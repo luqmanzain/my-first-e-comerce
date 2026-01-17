@@ -1,0 +1,82 @@
+/* 1. Global & Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+  background-color: #f4f7f9; 
+  font-family: 'Inter', sans-serif;
+  color: #2d3436;
+}
+
+/* 2. Navbar Glassmorphism */
+.navbar {
+  backdrop-filter: blur(15px);
+  background-color: rgba(33, 37, 41, 0.85) !important;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* 3. Kartu Produk Universal (Style Tokped/Shopee) */
+.product-card-universal {
+  transition: all 0.3s ease;
+  border: 1px solid #edf2f7 !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+  background: #fff;
+}
+
+.product-card-universal:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08) !important;
+  border-color: #00aa5b !important; /* Hijau khas Tokped saat hover */
+}
+
+/* Efek Zoom Gambar */
+.product-card-universal img {
+  transition: transform 0.5s ease;
+}
+
+.product-card-universal:hover img {
+  transform: scale(1.08);
+}
+
+/* 4. Badge Kategori */
+.badge-category {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background-color: #e2e8f0;
+  color: #4a5568;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+/* 5. Typography Harga */
+.price-tag {
+  color: #fa591d; /* Oranye Shopee/Tokped untuk harga */
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+/* 6. Custom Scrollbar (Biar makin Pro) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+/* 7. Responsivitas Mobile */
+@media (max-width: 576px) {
+    .card-body p { 
+      font-size: 0.85rem;
+      height: 38px; 
+      line-height: 1.2;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden; 
+    }
+}
